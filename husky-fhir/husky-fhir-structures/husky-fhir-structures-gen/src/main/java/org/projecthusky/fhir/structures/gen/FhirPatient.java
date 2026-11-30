@@ -629,11 +629,11 @@ public class FhirPatient extends org.hl7.fhir.r4.model.Patient {
 			}
 		}
 		final var patientAddress = new org.projecthusky.common.model.Address(new AddressBaseType());
-		if (!addressline1.isEmpty()) {
+		if (addressline1 != null && !addressline1.isEmpty()) {
 			patientAddress.setStreetAddressLine1(addressline1);
 		}
 
-		if (!addressline2.isEmpty()) {
+		if (addressline2 != null && !addressline2.isEmpty()) {
 			patientAddress.setStreetAddressLine2(addressline2);
 		}
 
